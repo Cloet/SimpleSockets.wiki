@@ -7,7 +7,9 @@ private void CreateClient()
      BindEvents(client);
      client.StartClient("127.0.0.1", 13000);
 }
-
+```
+When creating a client you have to bind your events to see useful data.
+```cs
 private static void BindEvents(SimpleSocketClient client)
 {
      client.AuthSuccess += ClientOnAuthSuccess;
