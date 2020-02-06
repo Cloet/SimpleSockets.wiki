@@ -92,6 +92,7 @@ public delegate void AuthenticationSuccess();
 private SimpleSocketClient _client;
 private static void Start() {
         _client = new SimpleSocketTcpClient();
+        BindEvents();
         _client.StartClient("127.0.0.1", 13000);
 }
 private static void BindEvents()
